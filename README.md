@@ -19,7 +19,7 @@ Building projects, learning new technologies, and turning ideas into real-world 
 ## 🧑‍💻 About Me
 
 - 🎓 B.Tech CSE Student
-- 🤖 Building **AvanAI**, my personal AI assistant
+- 🤖 Building **Ultron AI**, my personal AI assistant
 - 🔐 Working on AI-based security projects
 - 🧠 Learning Data Structures & Algorithms
 - 💻 Exploring Python, C++, AI and Full-Stack Development
@@ -30,7 +30,7 @@ Building projects, learning new technologies, and turning ideas into real-world 
 
 ## 🚀 Featured Projects
 
-### 🤖 AvanAI
+### 🤖 Ultron AI
 
 > My personal AI assistant.
 
@@ -43,7 +43,7 @@ Building projects, learning new technologies, and turning ideas into real-world 
 - 👁️ Vision capabilities
 - ⚙️ System automation
 
-🔗 **Repository:** [AVAN-AI](https://github.com/BLACK-KING369/AVAN-AI)
+🔗 **Repository:** [ULTRON-AI](https://github.com/BLACK-KING369/ULTRON)
 
 ---
 
