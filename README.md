@@ -20,6 +20,7 @@ Building projects, learning new technologies, and turning ideas into real-world 
 
 - 🎓 B.Tech CSE Student
 - 🤖 Building **Ultron AI**, my personal AI assistant
+- ✋ Built **HandWall**, a hand-gesture air writing and 3D viewer app
 - 🔐 Working on AI-based security projects
 - 🧠 Learning Data Structures & Algorithms
 - 💻 Exploring Python, C++, AI and Full-Stack Development
@@ -44,6 +45,25 @@ Building projects, learning new technologies, and turning ideas into real-world 
 - ⚙️ System automation
 
 🔗 **Repository:** [ULTRON-AI](https://github.com/BLACK-KING369/ULTRON)
+
+---
+
+### ✋ HandWall
+
+> Write in the air with your finger and explore 3D models with hand gestures.
+
+A real-time computer vision app that tracks your hand through the webcam. Write in the air and see it glow as neon, then switch to 3D mode, where you can also type any object name and an AI builds a 3D model of it.
+
+**Features:**
+- ✍️ Neon air writing with 6 colors and adjustable thickness
+- 🧽 Eraser: open palm to clear everything, or a finger eraser
+- 🎯 Hold-to-select menu: hold your finger on a button to press it
+- 🧊 3D viewer: pinch to rotate, two hands to zoom, zoom in to look inside
+- 🤖 AI model generator: type "bicycle" and get a 3D model (Gemini, Mistral, OpenRouter or OpenAI)
+
+**Built with:** Python, OpenCV, MediaPipe, NumPy, trimesh
+
+🔗 **Repository:** [HandWall](https://github.com/BLACK-KING369/HandWall)
 
 ---
 
@@ -88,6 +108,12 @@ A parking aggregation concept connecting parking owners with customers.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
+### AI & Computer Vision
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
 ### Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -112,3 +138,4 @@ AI / Machine Learning
 Backend Development
    ↓
 Advanced Software Engineering
+```
